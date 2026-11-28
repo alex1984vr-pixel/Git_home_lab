@@ -6,4 +6,4 @@ https://github.com/alex1984vr-pixel/Git_home_lab
 
 [Граф коммитов репозитория](https://github.com/alex1984vr-pixel/Git_home_lab/network)
 
-![Граф коммитов](https://github.com/alex1984vr-pixel/Git_home_lab/network)
+
