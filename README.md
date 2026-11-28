@@ -1,3 +1,2 @@
-# Git_home_lab
-Fork домашнего задания на тему "Git"
-#Master, commit 1
+# "GIT" Рябов Александр
+https://github.com/alex1984vr-pixel/Git_home_lab
